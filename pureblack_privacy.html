@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PureBlack — Privacy Policy</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #07090D; color: #E2E8F0; max-width: 720px; margin: 0 auto; padding: 36px 20px; line-height: 1.65; }
+    h1 { color: #10B981; font-size: 28px; margin-bottom: 6px; }
+    h2 { color: #F8FAFC; font-size: 18px; margin-top: 28px; }
+    p, li { color: #94A3B8; font-size: 15px; }
+    .meta { font-size: 13px; color: #64748B; margin-bottom: 24px; }
+  </style>
+</head>
+<body>
+  <h1>PureBlack — Privacy Policy</h1>
+  <div class="meta">Effective Date: December 3, 2026 • Developer: VS Studio</div>
+
+  <p>PureBlack ("the App") is developed by VS Studio with privacy as a core principle. The App operates <strong>100% offline</strong> and does not collect, store, transmit, or share any personal or non-personal user data.</p>
+
+  <h2>1. Zero Data Collection</h2>
+  <ul>
+    <li>PureBlack does <strong>not</strong> request internet access (<code>INTERNET</code> permission is not included).</li>
+    <li>PureBlack contains <strong>no</strong> advertising SDKs, analytics trackers, or third-party data collectors.</li>
+    <li>All user preferences (such as sleep timer duration, clock visibility, and privacy dimmer level) are stored strictly locally on your device via Android SharedPreferences and never leave your phone.</li>
+  </ul>
+
+  <h2>2. Permissions Used</h2>
+  <ul>
+    <li><strong>Display over other apps (SYSTEM_ALERT_WINDOW):</strong> Required solely to draw the user-initiated floating toggle button, pure black OLED overlay, and translucent privacy dimmer on top of other apps.</li>
+    <li><strong>Foreground Service (FOREGROUND_SERVICE / FOREGROUND_SERVICE_SPECIAL_USE):</strong> Keeps the user-activated overlay responsive with an ongoing notification containing instant Stop controls.</li>
+    <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Displays the active overlay notification with quick actions.</li>
+    <li><strong>Wake Lock (WAKE_LOCK):</strong> Keeps the underlying app active while the black screen overlay is displayed.</li>
+  </ul>
+
+  <h2>3. Contact</h2>
+  <p>If you have any questions regarding this Privacy Policy, please contact VS Studio via the developer support email listed on the Google Play Store page.</p>
+</body>
+</html>
